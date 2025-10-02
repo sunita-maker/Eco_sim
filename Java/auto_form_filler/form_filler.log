@@ -1,0 +1,37 @@
+2025-09-27 14:53:33,815 - WDM - INFO - ====== WebDriver manager ======
+2025-09-27 14:53:35,587 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-27 14:53:36,161 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-27 14:53:36,618 - WDM - INFO - There is no [win64] chromedriver "140.0.7339.207" for browser google-chrome "140.0.7339" in cache
+2025-09-27 14:53:36,618 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-27 14:53:37,775 - WDM - INFO - WebDriver version 140.0.7339.207 selected
+2025-09-27 14:53:37,779 - WDM - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.207/win32/chromedriver-win32.zip
+2025-09-27 14:53:37,780 - WDM - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.207/win32/chromedriver-win32.zip
+2025-09-27 14:53:38,253 - WDM - INFO - Driver downloading response is 200
+2025-09-27 14:53:39,679 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-27 14:53:41,225 - WDM - INFO - Driver has been saved in cache [C:\Users\athar\.wdm\drivers\chromedriver\win64\140.0.7339.207]
+2025-09-27 14:53:41,268 - main - ERROR - Error setting up browser: [WinError 193] %1 is not a valid Win32 application
+2025-09-27 14:54:22,065 - WDM - INFO - ====== WebDriver manager ======
+2025-09-27 14:54:23,585 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-27 14:54:24,071 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-27 14:54:24,615 - WDM - INFO - Driver [C:\Users\athar\.wdm\drivers\chromedriver\win64\140.0.7339.207\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2025-09-27 14:54:24,618 - main - ERROR - Error setting up browser: [WinError 193] %1 is not a valid Win32 application
+2025-09-27 15:00:05,337 - main - INFO - Setting up Chrome browser...
+2025-09-27 15:00:05,389 - main - INFO - Found Chrome at: C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-09-27 15:00:05,389 - main - INFO - Installing/updating ChromeDriver...
+2025-09-27 15:00:05,389 - WDM - INFO - ====== WebDriver manager ======
+2025-09-27 15:00:06,607 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-27 15:00:07,162 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-27 15:00:07,663 - WDM - INFO - Driver [C:\Users\athar\.wdm\drivers\chromedriver\win64\140.0.7339.207\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2025-09-27 15:00:07,664 - main - INFO - ChromeDriver installed successfully
+2025-09-27 15:00:07,666 - main - INFO - Creating WebDriver instance...
+2025-09-27 15:00:07,670 - main - ERROR - Error setting up browser: [WinError 193] %1 is not a valid Win32 application
+2025-09-27 15:01:29,227 - main - INFO - Setting up Chrome browser...
+2025-09-27 15:01:29,274 - main - INFO - Found Chrome at: C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-09-27 15:01:29,275 - main - INFO - Installing/updating ChromeDriver...
+2025-09-27 15:01:29,276 - WDM - INFO - ====== WebDriver manager ======
+2025-09-27 15:01:30,470 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-27 15:01:30,979 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-27 15:01:31,458 - WDM - INFO - Driver [C:\Users\athar\.wdm\drivers\chromedriver\win64\140.0.7339.207\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2025-09-27 15:01:31,460 - main - INFO - ChromeDriver installed successfully
+2025-09-27 15:01:31,460 - main - INFO - Creating WebDriver instance...
+2025-09-27 15:01:31,462 - main - ERROR - Error setting up browser: [WinError 193] %1 is not a valid Win32 application
